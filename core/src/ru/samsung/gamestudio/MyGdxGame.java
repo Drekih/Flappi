@@ -15,7 +15,7 @@ public class MyGdxGame extends Game {
 	SpriteBatch batch;
 	public OrthographicCamera camera;
 
-	ScreenGame screenGame
+	ScreenGame screenGame;
 
 	@Override
 	public void create () {
