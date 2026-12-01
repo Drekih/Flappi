@@ -28,7 +28,6 @@ public class MyGdxGame extends Game {
 		setScreen(screenGame);
 	}
 
-
 	@Override
 	public void dispose () {
 		screenGame.dispose();
