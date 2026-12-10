@@ -60,6 +60,29 @@ public class Bird {
         }
     }
 
+    public int getX() {
+        return x;
+    }
+
+    public int getY() {
+        return y;
+    }
+
+    public int getWidth() {
+        return width;
+    }
+
+    public int getHeight() {
+        return height;
+    }
+
+    public boolean isInField() {
+        if (y + height < 0) return false;
+        if (y > MyGdxGame.SCR_HEIGHT) return false;
+
+        return true;
+    }
+
     public void dispose() {
         for (Texture texture : framesArray) {
             texture.dispose();
